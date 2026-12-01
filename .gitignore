@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local duplicate song folder (Vite serves songs from public/songs/)
+/Songs/
+
+# Environment files
+.env
+.env.*
+
+# Logs & OS metadata
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
